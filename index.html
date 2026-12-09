@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Cursed 90s Object Are You?? | DIAL-UP! A Musical in 56k</title>
+<style>
+  :root { --mag:#ff00ff; --cy:#00ffff; --yel:#ffff00; --navy:#000080; --gray:#c0c0c0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    background: #000 url("https://media.giphy.com/media/4uUECGjdBWnzLbG1R4/source.gif") repeat-x top / 100% 14px;
+    color: #fff; font-family: "Comic Sans MS", "Comic Neue", cursive; text-align: center;
+    background-color: #000; padding: 28px 16px 60px;
+  }
+  .stars { position: fixed; inset: 0; z-index: -1; background:
+    radial-gradient(1px 1px at 10% 20%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 30% 70%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 55% 35%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 80% 80%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 90% 15%, #fff 50%, transparent 51%), radial-gradient(2px 2px at 20% 90%, #fff 50%, transparent 51%) #000;
+    animation: twinkle 3s steps(2) infinite; }
+  @keyframes twinkle { 50% { opacity: .6; } }
+  .win { max-width: 760px; margin: 0 auto; background: var(--gray); color: #000; border: 3px outset #fff;
+    box-shadow: 8px 8px 0 var(--mag); font-family: "Tahoma", "Verdana", sans-serif; }
+  .bar { background: linear-gradient(90deg, var(--navy), #1084d0); color: #fff; font-weight: bold; text-align: left;
+    padding: 6px 8px; display: flex; justify-content: space-between; align-items: center; font-size: 15px; }
+  .bar.red { background: linear-gradient(90deg, #a00, #f33); }
+  .bar span.x { background: var(--gray); color: #000; border: 2px outset #fff; padding: 0 7px; font-size: 13px; }
+  .body { padding: 22px 20px 26px; background: #fff; margin: 6px; border: 2px inset #fff; min-height: 340px; }
+  h1 { font-family: Impact, "Arial Black", sans-serif; letter-spacing: 1px; font-size: clamp(30px, 6vw, 54px); margin: 6px 0 4px;
+    background: linear-gradient(90deg, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00); background-size: 200% 100%;
+    -webkit-background-clip: text; background-clip: text; color: transparent; animation: slide 3s linear infinite;
+    filter: drop-shadow(3px 3px 0 #000); }
+  @keyframes slide { to { background-position: 200% 0; } }
+  .kick { color: var(--yel); font-size: 18px; margin: 0 0 18px; }
+  .qn { font-family: "Courier New", monospace; color: #a00; font-weight: bold; letter-spacing: 2px; }
+  .q { font-family: "Comic Sans MS", cursive; font-size: clamp(20px, 3.6vw, 28px); margin: 10px 0 22px; line-height: 1.3; }
+  .ans { display: block; width: 100%; margin: 12px 0; padding: 14px 16px; font: bold 18px "Comic Sans MS", cursive;
+    background: var(--gray); border: 3px outset #fff; cursor: pointer; text-align: left; color: #000; }
+  .ans:hover { background: #ffff99; }
+  .ans:active { border-style: inset; }
+  .ans:focus-visible { outline: 3px dashed var(--mag); outline-offset: 2px; }
+  .ans b { color: var(--mag); margin-right: 8px; }
+  .flavor { font-size: 14px; color: #555; margin-top: 16px; font-style: italic; }
+  .prog { height: 22px; border: 2px inset #fff; background: #fff; margin: 18px auto 6px; max-width: 460px; padding: 2px; }
+  .prog i { display: block; height: 100%; width: 0; background: repeating-linear-gradient(90deg, var(--navy) 0 14px, #fff 14px 17px); transition: width .2s; }
+  .modem { font-family: "Courier New", monospace; font-size: 15px; text-align: left; max-width: 460px; margin: 10px auto; color: #060; min-height: 120px; white-space: pre-line; }
+  .result img { width: 100%; max-width: 420px; border: 4px solid var(--yel); box-shadow: 6px 6px 0 var(--mag); animation: wobble 2.5s ease-in-out infinite; }
+  @keyframes wobble { 25% { transform: rotate(-2deg); } 75% { transform: rotate(2deg); } }
+  .result h2 { font-family: Impact, "Arial Black", sans-serif; font-size: clamp(24px, 4.6vw, 38px); margin: 18px 0 8px; color: #a00; text-shadow: 2px 2px 0 var(--yel); }
+  .result p { font-size: 18px; line-height: 1.45; margin: 8px auto; max-width: 600px; }
+  .notified { font-weight: bold; color: var(--navy); }
+  .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+  .btn { font: bold 18px Impact, "Arial Black", sans-serif; letter-spacing: 1px; padding: 12px 20px; border: 3px outset #fff; cursor: pointer; text-decoration: none; }
+  .btn.tix { background: var(--mag); color: #fff; }
+  .btn.again { background: var(--gray); color: #000; }
+  .chain { font-size: 13px; color: #666; margin-top: 18px; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { visibility: hidden; } }
+  footer { margin-top: 26px; font-size: 13px; color: var(--cy); }
+  footer img { display: block; margin: 0 auto 10px; max-width: 100%; }
+  [hidden] { display: none !important; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<h1>Which Cursed 90s Object Are You??</h1>
+<p class="kick">3 questions. 8 possible results. Zero of them are good.</p>
+
+<div class="win" role="region" aria-live="polite">
+  <div class="bar" id="bar"><span id="barTitle">QUIZ.EXE</span><span class="x" aria-hidden="true">X</span></div>
+  <div class="body" id="screen"></div>
+</div>
+
+<footer>
+  <img src="https://media.giphy.com/media/4okgs2hmwKm65Hrur6/source.gif" alt="">
+  A public service announcement from <b>DIAL-UP! A Musical in 56k</b>. The CyberStage, March 12 to April 4.
+</footer>
+
+<script>
+const TIX = "https://test-multi-payment.sites-staging.onthestage.tickets/show/6b19a3937b7098fae474e702";
+const C = "https://res.cloudinary.com/onthestage/image/upload/";
+const Q = {
+  "": { n: 1, q: "It is 11:58 PM on December 31, 1999. The computers are about to explode. Where are you?",
+        a: "In the basement, guarding the family PC with a baseball bat.", b: "At the mall. It is closed. I am inside anyway.",
+        f: "Loading question 1 of 3... please do not pick up the phone." },
+  a:  { n: 2, q: "Your mom picks up the phone at 99% of a 3-hour download. You...",
+        a: "Scream so loud the neighbors' modem disconnects too.", b: "Say nothing. Start again. Plan revenge for 6 to 8 business years.",
+        f: "Your answers are being faxed to your mom." },
+  b:  { n: 2, q: "A mall security guard rolls toward you on a mall cop scooter. You...",
+        a: "Slap-bracelet him. Run.", b: "Freeze, glow faintly, and hope he thinks you are decor.",
+        f: "Your answers are being faxed to your mom." },
+  aa: { n: 3, q: "Pick your AIM away message.",
+        a: "BRB!!!!!!!!!!!!!! (no explanation)", b: "\"if u know, u know\" (nobody knows)",
+        f: "Almost done. The computers can sense your fear." },
+  ab: { n: 3, q: "What lives under your bed?",
+        a: "400 free-trial internet CDs. I am building something.", b: "A digital pet I have let die 31 times. It forgives me.",
+        f: "Almost done. The computers can sense your fear." },
+  ba: { n: 3, q: "Pick a snack.",
+        a: "Whatever is in the vending machine I just body-checked.", b: "Pop Rocks and soda. I have been warned. I do not care.",
+        f: "Almost done. The computers can sense your fear." },
+  bb: { n: 3, q: "Your ideal Saturday night?",
+        a: "Staring into a lamp for 6 hours. Feeling things.", b: "Taping the radio for a mixtape. The DJ talks over the start every time.",
+        f: "Almost done. The computers can sense your fear." }
+};
+const R = {
+  aaa: ["A HAUNTED MODEM", "v1796846746/231/site_builder/vilxki1xw1vriewwud3u.jpg", "You have been trying to connect since 1997. You do not know to what. At 3 AM you still scream, and the family has stopped asking why. Unplugging you does nothing."],
+  aab: ["A PAGER AT THE BOTTOM OF THE COMMUNITY POOL", "v1796846747/231/site_builder/ezlpmqt9roqvkd6kovep.jpg", "You were dropped in the deep end in 1998 and you are STILL buzzing. Lifeguards fear you. Kids dive for you on a dare. Message waiting: 911 911 911."],
+  aba: ["A FLOPPY DISK SOMEONE USES AS A COASTER", "v1796846747/231/site_builder/jvqztdphcyajt78nqkjk.jpg", "You were made to hold a book report. Instead you hold a mug of coffee, every morning, forever. Your label says IMPORTANT DO NOT LOSE. You are sticky."],
+  abb: ["A DYING VIRTUAL PET IN A LOCKED LOCKER OVER SPRING BREAK", "v1796846748/231/site_builder/kmoszqiqmnn6pt0ivtol.jpg", "You have been beeping for three days. You do not want food anymore. You want revenge. You have died 31 times and you remember every single one."],
+  baa: ["A USED AND BROKEN SLAP BRACELET", "v1796846749/231/site_builder/njddzfhmsbnsswooaobn.jpg", "The fabric is gone. You are just a strip of sharp metal now. You still slap. You slap harder. The school nurse has your picture on the wall."],
+  bab: ["A HALF-CHEWED GLOW STICK", "v1796846750/231/site_builder/ifkgts4phxfrtl1plckm.jpg", "Someone bit you to see what would happen. You glowed on their teeth for an hour. You have no regrets. They have several."],
+  bba: ["THE LAVA LAMP BLOB THAT NEVER MAKES IT TO THE TOP", "v1796846752/231/site_builder/gwmptwekiyylgvw0lfs0.jpg", "The other blobs go up. You stay. You have been \"warming up\" since 1994. Honestly? Respect."],
+  bbb: ["A MIXTAPE UNSPOOLED ON THE SIDE OF THE HIGHWAY", "v1796846752/231/site_builder/yepgst1izmjymihu5s8d.jpg", "You are 40 feet of brown ribbon on the shoulder of the interstate. A love song is still on you somewhere. Nobody will ever hear it. Beautiful, actually."]
+};
+const screen = document.getElementById("screen"), bar = document.getElementById("bar"), barTitle = document.getElementById("barTitle");
+let audio;
+
+// A few seconds of fake modem handshake, made with the Web Audio API (no sound files).
+function screech() {
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    const t0 = audio.currentTime, g = audio.createGain();
+    g.gain.value = 0.05; g.connect(audio.destination);
+    const tones = [[350, 0, .25], [440, 0, .25], [1650, .35, .5], [980, .9, .35], [2100, 1.3, .3], [1200, 1.65, .25]];
+    tones.forEach(([f, s, d]) => { const o = audio.createOscillator(); o.type = "square"; o.frequency.value = f; o.connect(g); o.start(t0 + s); o.stop(t0 + s + d); });
+    const n = audio.createBufferSource(), buf = audio.createBuffer(1, audio.sampleRate * 0.7, audio.sampleRate), ch = buf.getChannelData(0);
+    for (let i = 0; i < ch.length; i++) ch[i] = Math.random() * 2 - 1;
+    n.buffer = buf; n.connect(g); n.start(t0 + 2.0);
+  } catch (e) { /* no sound is fine */ }
+}
+
+function ask(path) {
+  const q = Q[path];
+  bar.classList.remove("red"); barTitle.textContent = "QUIZ.EXE - Question " + q.n + " of 3";
+  screen.innerHTML = "";
+  const qn = el("div", "qn", "QUESTION " + q.n + " OF 3"), qq = el("p", "q", q.q);
+  screen.append(qn, qq);
+  [["a", "A"], ["b", "B"]].forEach(([k, L]) => {
+    const btn = el("button", "ans"); btn.type = "button";
+    btn.innerHTML = "<b>" + L + ")</b>"; btn.append(document.createTextNode(q[k]));
+    btn.onclick = () => (q.n < 3 ? ask(path + k) : calculate(path + k));
+    screen.append(btn);
+  });
+  screen.append(el("p", "flavor", q.f));
+  screen.querySelector(".ans").focus({ preventScroll: true });
+}
+
+function calculate(key) {
+  barTitle.textContent = "Connecting to the Cursed Object Database...";
+  screen.innerHTML = "";
+  const log = el("div", "modem"), prog = el("div", "prog"), fill = document.createElement("i");
+  prog.append(fill); screen.append(el("p", "q", "Calculating your result..."), prog, log);
+  screech();
+  const lines = ["ATDT 1-900-DIAL-UP", "CONNECT 2400... 9600... 28800...", "Mom picked up the phone. Retrying.", "CONNECT 56000", "Consulting Madame Modem...", "Result found. It is not good."];
+  let i = 0;
+  const tick = setInterval(() => {
+    if (i < lines.length) { log.textContent += lines[i] + "\n"; fill.style.width = Math.round(((i + 1) / lines.length) * 100) + "%"; i++; }
+    else { clearInterval(tick); reveal(key); }
+  }, 520);
+}
+
+function reveal(key) {
+  const [name, img, desc] = R[key];
+  bar.classList.add("red"); barTitle.textContent = "!!! RESULT.TXT !!!";
+  screen.innerHTML = "";
+  const box = el("div", "result");
+  const pic = document.createElement("img"); pic.src = C + img; pic.alt = "A cartoon of " + name.toLowerCase() + ".";
+  box.append(pic, el("h2", "", "YOU ARE " + name + "!!"), el("p", "", desc),
+    el("p", "notified", "Your 90s object has been notified. It is coming to DIAL-UP!. So should you."));
+  const btns = el("div", "btns");
+  const tix = el("a", "btn tix", "GET TIX BEFORE Y2K"); tix.href = TIX; tix.target = "_top";
+  const again = el("button", "btn again", "TAKE IT AGAIN"); again.type = "button"; again.onclick = () => ask("");
+  btns.append(tix, again); box.append(btns);
+  const chain = el("p", "chain", "Forward this quiz to 10 friends or u will have bad luck for 7 years. "); chain.append(el("span", "blink", "(This is a joke. Mostly.)"));
+  box.append(chain); screen.append(box);
+  again.focus({ preventScroll: true });
+}
+
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+ask("");
+</script>
+</body>
+</html>
